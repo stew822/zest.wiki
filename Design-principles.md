@@ -9,7 +9,7 @@ You can think of your content as a repository, which is accessed by a number of 
 The following graphic shows the overall design.
 
 [[images/cms-design.jpg]]
-
+![alt text](images/cms-design.jpg)
 __Figure 1: Architecture of a CMS. <br /> 
 Yellow circles are applications; blue cylinders are databases.__
 
