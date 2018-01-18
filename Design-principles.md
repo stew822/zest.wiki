@@ -1,9 +1,3 @@
-See links
-* https://en.wikipedia.org/wiki/Data_management
-* https://en.wikipedia.org/wiki/Knowledge_organization
-* Interesting attempt, but limited https://docs.cubicweb.org/book/intro/concepts.html 
-* Should be able to work as a https://en.wikipedia.org/wiki/Geospatial_content_management_system
-
 I have been thinking about how a Content Management System (CMS) should be designed in order to be used for both website and general content management. They are currently monolithic beasts which I believe should be decomposed into a number of smaller pieces of technology.
 
 I distinguish 'content' from data. I think the word refers to something a little more abstract. When you create content, you want to preserve it for the future. Data can come and go easily, but content takes a lot of time to create. This page is some content I wrote. A database containing car registrations is content, probably with different pieces of information like `registration date`, `owner` and `license plate`. An image is a type of content. The point is, content is something that is valuable and you want to have guaranteed access to, even with changing software and toolsets. 
